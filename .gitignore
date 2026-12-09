@@ -1,0 +1,16 @@
+# Plot files written by the notebook
+pred_vs_actual.png
+residuals.png
+feat_importance.png
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
